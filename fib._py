@@ -1,0 +1,19 @@
+def fibonacci_iter(n):
+    a, b = 0, 1
+    for i in range(n):
+        print(a, end=" ")
+        a, b = b, a + b
+
+def fibonacci_rec(n):
+    if n <= 1:
+        return n
+    return fibonacci_rec(n-1) + fibonacci_rec(n-2)
+
+num = int(input("Enter number of terms: "))
+
+print("Fibonacci using iteration:")
+fibonacci_iter(num)
+
+print("\nFibonacci using recursion:")
+for i in range(num):
+    print(fibonacci_rec(i), end=" ")
